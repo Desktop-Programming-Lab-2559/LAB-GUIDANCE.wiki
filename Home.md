@@ -8,10 +8,12 @@
 ก่อนที่จะทำการทดลอง นักศึกษาจะต้องจัดเตรียมสภาพแวดล้อมที่จำเป็น ได้แก่
 
 * ต้องสมัครสมาชิกของเวบไซต์ [Github](http://github.com)
+ * วิธีสมัครสมาชิก 
 * ต้องมีเครื่องคอมพิวเตอร์ ที่ลงโปรแกรม Visual Studio โดยจะต้องลงชุดคอมไพล์ภาษา C/C++ และ C#
+ * การลงโปรแกรม Visual Studio
 * ต้องสามารถเชื่อมต่อกับระบบ internet เพื่อการส่งงาน (ในขณะที่ทำการทดลอง สามารถดาวน์โหลดใบงานที่เป็นไฟล์ pdf มาอ่านโดยไม่ต้อง online ก็ได้)
-## ความรู้พื้นฐานในการทดลอง
 
+## ความรู้พื้นฐานในการทดลอง
 * มีความรู้พื้นฐานในภาษาซี
 * พื้นฐานภาษา C# ดูได้จาก [ที่นี่](https://github.com/Desktop-Programming-Lab-2559/KB-BASIC-CSharp)
 * ความรู้พื้นฐานในการใช้งานภาษา markdown ซึ่งเป็นภาษาที่ใช้เขียน document บน wiki สามารถศึกษาเพิ่มเติมได้จากที่เหล่านี้
@@ -19,8 +21,6 @@
  * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
  * [basic writing and formatting syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
  * และจากแหล่งอื่นๆ
-
-
 
 # ระหว่างการทดลอง
 ## การทำสำเนาใบงานไปยัง account ของตนเอง
