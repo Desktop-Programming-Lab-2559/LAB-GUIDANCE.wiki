@@ -39,7 +39,7 @@
 
 การตรวจงาน จะตรวจจากความก้าวหน้าในการ commit ถ้าพบว่างานของใครมีการ commit เพียงครั้งเดียว จะต้องสามารถอธิบายได้ว่า เป็นงานที่ทำเอง ไม่ได้คัดลอกผลของนักศึกษาคนอื่นๆ มาส่ง
 
-**ดูวิธีการตรวจสอบได้จาก [ที่นี่](https://github.com/Desktop-Programming-Lab-2559/LAB-GUIDANCE/blob/master/History-checking)**
+**ดูวิธีการตรวจสอบได้จาก [ที่นี่](https://github.com/Desktop-Programming-Lab-2559/LAB-GUIDANCE/blob/master/History-checking.md)**
 
 
 
