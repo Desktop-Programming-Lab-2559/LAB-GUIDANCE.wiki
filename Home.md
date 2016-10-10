@@ -15,7 +15,13 @@
 
 * มีความรู้พื้นฐานในภาษาซี
 * พื้นฐานภาษา C# ดูได้จาก [ที่นี่](https://github.com/Desktop-Programming-Lab-2559/KB-BASIC-CSharp)
-* ความรู้พื้นฐานในการใช้งานภาษา markdown (เป็นภาษาที่ใช้เขียน document บน wiki)
+* ความรู้พื้นฐานในการใช้งานภาษา markdown ซึ่งเป็นภาษาที่ใช้เขียน document บน wiki สามารถศึกษาเพิ่มเติมได้จากที่เหล่านี้
+ * [Mastering markdown](https://guides.github.com/features/mastering-markdown/)
+ * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+ * [basic writing and formatting syntax](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
+ * และจากแหล่งอื่นๆ
+
+
 
 # ระหว่างการทดลอง
 
